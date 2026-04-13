@@ -1,0 +1,4 @@
+topic deny #
+
+user test
+topic readwrite in/#
